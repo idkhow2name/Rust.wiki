@@ -11,8 +11,8 @@ Some resources based on [Discord](https://discord.gg/rust-lang-community).
 5. Learn Rust page: https://www.rust-lang.org/learn
 
 ## Example program(s).
-1. Hello, World: [Placeholder]https://example.com
-2. 6ix 7even CLI: [Placeholder]https://example.com
+1. Hello, World: [Placeholder](https://example.com)
+2. 6ix 7even CLI: [Placeholder](https://example.com)
 
 ## TODO
 1. Makes a dedicated wiki
